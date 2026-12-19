@@ -1,6 +1,6 @@
 # How to Become an Independent Medicare Broker
 
-Source for the article at https://truongnik21.github.io/become-a-medicare-broker/
+Source for the article at https://medigateinsurancegroup.github.io/become-a-medicare-broker/
 
 - `index.html` - the article (single page, no build step)
 - `share.png` - preview image shown when the link is shared on LinkedIn, Facebook, etc.
