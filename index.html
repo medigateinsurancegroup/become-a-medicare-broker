@@ -1,6 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NJ6XTW4K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-site-verification" content="OiHZrAlzx6Jc1jWJVLhGTaBbg1pCzIlQE_D9Ky8CexA" />
@@ -163,5 +169,10 @@ ol.steps li{margin-bottom:14px}
 </main>
 
 <div class="sticky"><a href="tel:+18007086291" target="_top">📞 Call (800) 708-6291</a></div>
+<script>
+document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';
+if(h.indexOf('tel:')===0)gtag('event','call_click',{link_text:a.textContent.trim()});
+else if(h.indexOf('calendly.com')>-1)gtag('event','book_call_click',{link_text:a.textContent.trim()});});
+</script>
 </body>
 </html>
